@@ -1,0 +1,25 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'SF Pro Display', 'Inter', -apple-system, BlinkMacSystemFont,
+    'Helvetica Neue', sans-serif;
+  background: var(--bg, #0A0A0B);
+  color: var(--text, #F5F5F7);
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes shimmer {
+  0%   { background-position: -600px 0; }
+  100% { background-position:  600px 0; }
+}
+
+.sk {
+  background: linear-gradient(90deg,
+    var(--bg-elev-2, #18181B) 25%,
+    var(--bg-elev,   #111113) 50%,
+    var(--bg-elev-2, #18181B) 75%
+  );
+  background-size: 600px 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+  border-radius: 8px;
+}
